@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ScamLens AI
 
 **An Explainable Artificial Intelligence System for Digital Scam Detection, Risk Assessment and Message Investigation**
@@ -117,3 +118,7 @@ ScamLens_AI_GitHub_Repository/
 
 ## Dataset reference
 Almeida, T. A., Gómez Hidalgo, J. M., & Yamakami, A. (2011). Contributions to the study of SMS spam filtering: new collection and results. Proceedings of the 2011 ACM Symposium on Document Engineering. UCI Machine Learning Repository, SMS Spam Collection. https://doi.org/10.24432/C5CC84
+=======
+# ScamLens-AI
+An Explainable AI System for Digital Scam Detection, Risk Assessment and Message Investigation
+>>>>>>> f0817fe815eda8cc71358a0f8145145a5c3360e8
